@@ -105,7 +105,7 @@ export const homepage = {
   },
   services: {
     title: "Des solutions pour tous vos besoins",
-    subtitle: "De l'urgence au projet de rénovation, notre équipe qualifiée intervient avec professionnalisme.",
+    subtitle: `De l'urgence au projet de rénovation, ${siteConfig.name} intervient avec professionnalisme à ${siteConfig.address.city} et environs.`,
   },
   realisations: {
     title: "Nos réalisations",
@@ -344,13 +344,13 @@ export const aPropos = {
     title: "Notre histoire",
     paragraphs: [
       `Fondé en ${siteConfig.foundedYear} par ${siteConfig.founder}, ${siteConfig.name} est né d'une passion pour le métier et d'une conviction simple : un plombier doit être fiable, réactif et transparent.`,
-      `Après ${siteConfig.yearsExperience} ans d'expérience et plus de ${siteConfig.interventionsCount} interventions, nous restons fidèles à ces valeurs. Notre équipe de techniciens qualifiés intervient chaque jour dans ${siteConfig.address.city} et ses environs pour des dépannages, installations et rénovations.`,
-      "Certifiés RGE et couverts par une assurance décennale, nous accompagnons nos clients dans tous leurs projets de plomberie et de chauffage, du dépannage urgent à la rénovation complète.",
+      `Fort de ${siteConfig.yearsExperience} ans d'expérience dans le domaine de la plomberie et du chauffage, ${siteConfig.founder} a créé ${siteConfig.name} pour proposer un service de proximité, réactif et de qualité à ${siteConfig.address.city} et dans toute la vallée du Rhône.`,
+      `Spécialisé dans les travaux d'installation d'eau et de gaz en tous locaux, ${siteConfig.name} accompagne ses clients dans tous leurs projets de plomberie et de chauffage, du dépannage urgent à la rénovation complète de salle de bain.`,
     ],
   },
   equipe: {
-    title: "Notre équipe",
-    subtitle: "Des professionnels qualifiés et passionnés à votre service.",
+    title: "Votre artisan plombier",
+    subtitle: `${siteConfig.founder}, artisan plombier chauffagiste à ${siteConfig.address.city}, à votre service pour tous vos projets.`,
   },
   chiffres: {
     title: "En quelques chiffres",

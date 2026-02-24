@@ -15,22 +15,22 @@ const HERO_GENERIQUE = "/images/heroes/generique-plombier.jpeg";
 /** #3 — 16:9 — hero plomberie + page plomberie-tuyauterie */
 const IMG_PLOMBERIE_HERO = "/images/heroes/plomberie.jpeg";
 
-/** #4 — 16:9 — hero renovation-sdb + page renovation-complete + realisation sdb-oullins-after */
+/** #4 — 16:9 — hero renovation-sdb + page renovation-complete + realisation sdb-reventin-vaugris-after */
 const IMG_RENOVATION_SDB = "/images/heroes/renovation-sdb.jpeg";
 
-/** #15 — 4:3 — page douche-italienne + realisation douche-lyon7-after */
+/** #15 — 4:3 — page douche-italienne + realisation douche-communay-after */
 const IMG_DOUCHE_ITALIENNE = "/images/pages/renovation-douche-italienne.jpeg";
 
-/** #16 — 4:3 — page PMR + realisation sdb-pmr-lyon6-after */
+/** #16 — 4:3 — page PMR + realisation sdb-pmr-ternay-after */
 const IMG_SDB_PMR = "/images/pages/renovation-pmr.jpeg";
 
-/** #17 — 3:2 — page chaudiere-gaz + realisation chaudiere-tassin-after */
+/** #17 — 3:2 — page chaudiere-gaz + realisation chaudiere-seyssuel-after */
 const IMG_CHAUDIERE_GAZ = "/images/pages/chauffage-chaudiere-gaz.jpeg";
 
-/** #19 — 3:2 — page plancher-chauffant + realisation plancher-ecully-after */
+/** #19 — 3:2 — page plancher-chauffant + realisation plancher-estrablin-after */
 const IMG_PLANCHER_CHAUFFANT = "/images/pages/chauffage-plancher-chauffant.jpeg";
 
-/** #8 — 4:3 — section urgence-card + realisation depannage-lyon2-before */
+/** #8 — 4:3 — section urgence-card + realisation depannage-loire-sur-rhone-before */
 const IMG_FUITE_EAU = "/images/sections/urgence-card.png";
 
 // ============================================================
@@ -85,24 +85,24 @@ export const pageImages: Record<string, string> = {
 // Realisations avant/apres (20 emplacements → 14 images uniques)
 // ============================================================
 export const realisationImages: Record<string, string> = {
-  "sdb-villeurbanne-before":        "/images/realisations/sdb-villeurbanne-before.jpeg",
-  "sdb-villeurbanne-after":         "/images/realisations/sdb-villeurbanne-after.png",
-  "cuisine-lyon3-before":           "/images/realisations/cuisine-lyon3-before.png",
-  "cuisine-lyon3-after":            "/images/realisations/cuisine-lyon3-after.jpeg",
-  "chauffe-eau-caluire-before":     "/images/realisations/chauffe-eau-caluire-before.png",
-  "chauffe-eau-caluire-after":      "/images/realisations/chauffe-eau-caluire-after.png",
-  "pac-bron-before":                "/images/realisations/pac-bron-before.jpeg",
-  "pac-bron-after":                 "/images/realisations/pac-bron-after.png",
-  "sdb-pmr-lyon6-before":           "/images/realisations/sdb-pmr-lyon6-before.jpeg",
-  "sdb-pmr-lyon6-after":            IMG_SDB_PMR,
-  "chaudiere-tassin-before":        "/images/realisations/chaudiere-tassin-before.png",
-  "chaudiere-tassin-after":         IMG_CHAUDIERE_GAZ,
-  "douche-lyon7-before":            "/images/realisations/douche-lyon7-before.png",
-  "douche-lyon7-after":             IMG_DOUCHE_ITALIENNE,
-  "plancher-chauffant-ecully-before": "/images/realisations/plancher-chauffant-ecully-before.png",
-  "plancher-chauffant-ecully-after":  IMG_PLANCHER_CHAUFFANT,
-  "depannage-lyon2-before":         IMG_FUITE_EAU,
-  "depannage-lyon2-after":          "/images/realisations/depannage-lyon2-after.png",
-  "sdb-complete-oullins-before":    "/images/realisations/sdb-complete-oullins-before.png",
-  "sdb-complete-oullins-after":     IMG_RENOVATION_SDB,
+  "sdb-chasse-sur-rhone-before":          "/images/realisations/sdb-villeurbanne-before.jpeg",
+  "sdb-chasse-sur-rhone-after":           "/images/realisations/sdb-villeurbanne-after.png",
+  "cuisine-vienne-before":                "/images/realisations/cuisine-lyon3-before.png",
+  "cuisine-vienne-after":                 "/images/realisations/cuisine-lyon3-after.jpeg",
+  "chauffe-eau-givors-before":            "/images/realisations/chauffe-eau-caluire-before.png",
+  "chauffe-eau-givors-after":             "/images/realisations/chauffe-eau-caluire-after.png",
+  "pac-pont-eveque-before":               "/images/realisations/pac-bron-before.jpeg",
+  "pac-pont-eveque-after":                "/images/realisations/pac-bron-after.png",
+  "sdb-pmr-ternay-before":                "/images/realisations/sdb-pmr-lyon6-before.jpeg",
+  "sdb-pmr-ternay-after":                 IMG_SDB_PMR,
+  "chaudiere-seyssuel-before":            "/images/realisations/chaudiere-tassin-before.png",
+  "chaudiere-seyssuel-after":             IMG_CHAUDIERE_GAZ,
+  "douche-communay-before":               "/images/realisations/douche-lyon7-before.png",
+  "douche-communay-after":                IMG_DOUCHE_ITALIENNE,
+  "plancher-chauffant-estrablin-before":  "/images/realisations/plancher-chauffant-ecully-before.png",
+  "plancher-chauffant-estrablin-after":   IMG_PLANCHER_CHAUFFANT,
+  "depannage-loire-sur-rhone-before":     IMG_FUITE_EAU,
+  "depannage-loire-sur-rhone-after":      "/images/realisations/depannage-lyon2-after.png",
+  "sdb-complete-reventin-vaugris-before": "/images/realisations/sdb-complete-oullins-before.png",
+  "sdb-complete-reventin-vaugris-after":  IMG_RENOVATION_SDB,
 };
